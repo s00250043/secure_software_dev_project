@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Register{% endblock %}
+{% block content %}
+<h1>Register</h1>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<form method="post" class="account-form">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="username">Username</label>
+  <small id="name-rule">3–32 letters, digits, dots, underscores or hyphens. Start with a letter or digit.</small>
+  <input id="username" name="username" aria-describedby="name-rule" autocomplete="username" autocapitalize="none" minlength="3" maxlength="32" required>
+  <label for="email">Contact address</label>
+  <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+  <label for="password">Passphrase</label>
+  <small id="pass-rule">15–128 characters</small>
+  <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="pass-rule" minlength="15" maxlength="128" required>
+  <label for="confirm_password">Confirm passphrase</label>
+  <input id="confirm_password" name="confirm_password" type="password" autocomplete="new-password" maxlength="128" required>
+  <button type="submit">Create account</button>
+</form>
+{% endblock %}
