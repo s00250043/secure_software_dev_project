@@ -26,8 +26,8 @@ Register a **separate student account** using a fictional address such as `rowan
 
 | File | Contents |
 | --- | --- |
-| [Threat model](assessment/Threat%20Model%20%28revised%29.docx) | Actors, boundaries, data-flow diagram, ten STRIDE findings, controls, evidence and residual risks |
-| [Project report and change log](assessment/Project%20Report%20and%20Change%20Log%20%28revised%29.docx) | Before/after source excerpts, file inventory, PII encryption, additional controls, references and marking checklist |
+| [Threat model](assessment/Threat%20Model%20Completed.docx) | Actors, boundaries, data-flow diagram, ten STRIDE findings, controls, evidence and residual risks |
+| [Project report and change log](assessment/Project%20Report%20and%20Change%20Log%20Completed.docx) | Before/after source excerpts, file inventory, PII encryption, additional controls, references and marking checklist |
 | [Editable Microsoft model](assessment/Rollbook.tm7) | Online request path and ten reviewed threat instances |
 | [Browser-readable model report](assessment/Threat%20Modeling%20Report.html) | The same reviewed findings, grouped by data flow |
 
